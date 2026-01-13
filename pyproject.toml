@@ -1,0 +1,22 @@
+[project]
+name = "openstack_ops"
+version = "0.1.0"
+description = "Openstack Management Toolkit"
+authors = [
+    {name = "Furkan", email = "info@furkandemir.net"},
+]
+dependencies = [
+    "openstacksdk>=3.0.0",
+    "typer[all]>=0.9.0",
+    "rich>=13.0.0",
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0"
+]
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+ops = "openstack_ops.cli:app"
